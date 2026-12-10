@@ -8,7 +8,7 @@
     "build": "vite build"
   },
   "dependencies": {
-    "preact": "^10.24.0"
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
